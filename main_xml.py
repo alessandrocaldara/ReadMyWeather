@@ -122,5 +122,4 @@ Références :
 - TP2: Utiliser une API existante de Akouété Antonin Sedoh & Giovanna Di Marzo Serugendo (cours : Mashup, contextualisation et qualité des services 2025)
 - Liens API et documentation : https://opendatadocs.meteoswiss.ch/fr/a-data-groundbased/a1-automatic-weather-stations?Structure+des+donn%C3%A9es=un-fichier-contenant-toutes-les-stations
 - https://www.meteosuisse.admin.ch/services-et-publications/service/open-data.html
-- L'application a été programmé avec l'aide d'intelligence artificielle tel que Gemini ainsi que ChatGPT
 """
