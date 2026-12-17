@@ -1,0 +1,1103 @@
+{
+  "info_commune": [
+    {
+      "station_abbr": "ABO",
+      "NPA": "3715",
+      "type_climat": "ET (Toundra)",
+      "temp_max": 16.9,
+      "temp_min": -12.9
+    },
+    {
+      "station_abbr": "AEG",
+      "NPA": "6315",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 24.0,
+      "temp_min": -6.0
+    },
+    {
+      "station_abbr": "AIG",
+      "NPA": "1860",
+      "type_climat": "Dfb (Tempéré – continental humide)",
+      "temp_max": 22.0,
+      "temp_min": 1.0
+    },
+    {
+      "station_abbr": "ALT",
+      "NPA": "6460",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 24.0,
+      "temp_min": 2.0
+    },
+    {
+      "station_abbr": "AND",
+      "NPA": "7440",
+      "type_climat": "Dfb (Tempéré continental humide)",
+      "temp_max": 17.8,
+      "temp_min": -10.7
+    },
+    {
+      "station_abbr": "ANT",
+      "NPA": "6490",
+      "type_climat": "Dfc (Subarctique)",
+      "temp_max": 16.6,
+      "temp_min": -11.4
+    },
+    {
+      "station_abbr": "ARH",
+      "NPA": "9420",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 20.0,
+      "temp_min": -5.0
+    },
+    {
+      "station_abbr": "ARO",
+      "NPA": "7050",
+      "type_climat": "Dfc (Subarctique)",
+      "temp_max": 26.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "ATT",
+      "NPA": "3961",
+      "type_climat": "ET (Toundra)",
+      "temp_max": 6.0,
+      "temp_min": -20.0
+    },
+    {
+      "station_abbr": "BAN",
+      "NPA": "3073",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 24.5,
+      "temp_min": -8.0
+    },
+    {
+      "station_abbr": "BAS",
+      "NPA": "4102",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 26.0,
+      "temp_min": -9.0
+    },
+    {
+      "station_abbr": "BEH",
+      "NPA": "7748",
+      "type_climat": "ET (Toundra)",
+      "temp_max": 4.0,
+      "temp_min": -15.0
+    },
+    {
+      "station_abbr": "BER",
+      "NPA": "3052",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 24.2,
+      "temp_min": -3.3
+    },
+    {
+      "station_abbr": "BEZ",
+      "NPA": "5312",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 25.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "BIA",
+      "NPA": "6710",
+      "type_climat": "Cfb (Océanique chaud, influence méditerranéenne)",
+      "temp_max": 28.0,
+      "temp_min": 2.0
+    },
+    {
+      "station_abbr": "BIE",
+      "NPA": "1145",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 23.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "BIN",
+      "NPA": "3996",
+      "type_climat": "Dfc (Subarctique de montagne)",
+      "temp_max": 15.0,
+      "temp_min": -9.5
+    },
+    {
+      "station_abbr": "BIV",
+      "NPA": "7457",
+      "type_climat": "Dfc (Subarctique)",
+      "temp_max": 16.0,
+      "temp_min": -10.0
+    },
+    {
+      "station_abbr": "BIZ",
+      "NPA": "9220",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 24.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "BLA",
+      "NPA": "3919",
+      "type_climat": "ET (Toundra alpine)",
+      "temp_max": 12.0,
+      "temp_min": -11.0
+    },
+    {
+      "station_abbr": "BOL",
+      "NPA": "3766",
+      "type_climat": "Dfb (Tempéré continental humide)",
+      "temp_max": 21.0,
+      "temp_min": -5.0
+    },
+    {
+      "station_abbr": "BOU",
+      "NPA": "1897",
+      "type_climat": "Cfb (Océanique chaud, influence méditerranéenne)",
+      "temp_max": 27.0,
+      "temp_min": 3.0
+    },
+    {
+      "station_abbr": "BRL",
+      "NPA": "2406",
+      "type_climat": "Dfb (Climat continental froid – Vallée du Jura)",
+      "temp_max": 18.0,
+      "temp_min": -15.0
+    },
+    {
+      "station_abbr": "BRZ",
+      "NPA": "3855",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 25.0,
+      "temp_min": -4.0
+    },
+    {
+      "station_abbr": "BUF",
+      "NPA": "7530",
+      "type_climat": "ET (Toundra alpine)",
+      "temp_max": 12.0,
+      "temp_min": -14.0
+    },
+    {
+      "station_abbr": "BUS",
+      "NPA": "5033",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 25.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "CDF",
+      "NPA": "2300",
+      "type_climat": "Dfb (Continental humide)",
+      "temp_max": 20.0,
+      "temp_min": -9.0
+    },
+    {
+      "station_abbr": "CDM",
+      "NPA": "1862",
+      "type_climat": "Dfc (Subarctique de montagne)",
+      "temp_max": 17.0,
+      "temp_min": -7.0
+    },
+    {
+      "station_abbr": "CEV",
+      "NPA": "6675",
+      "type_climat": "Cfb (Océanique chaud à influence méditerranéenne)",
+      "temp_max": 27.0,
+      "temp_min": 2.0
+    },
+    {
+      "station_abbr": "CGI",
+      "NPA": "1260",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 26.0,
+      "temp_min": 0.0
+    },
+    {
+      "station_abbr": "CHA",
+      "NPA": "2616",
+      "type_climat": "Dfc (Subarctique de montagne)",
+      "temp_max": 15.0,
+      "temp_min": -8.0
+    },
+    {
+      "station_abbr": "CHB",
+      "NPA": "1343",
+      "type_climat": "Dfb (Continental humide)",
+      "temp_max": 21.0,
+      "temp_min": -6.0
+    },
+    {
+      "station_abbr": "CEV",
+      "NPA": "6675",
+      "type_climat": "Cfb (Océanique chaud à influence méditerranéenne)",
+      "temp_max": 27.0,
+      "temp_min": 2.0
+    },
+    {
+      "station_abbr": "CGI",
+      "NPA": "1260",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 26.0,
+      "temp_min": 0.0
+    },
+    {
+      "station_abbr": "CHA",
+      "NPA": "2616",
+      "type_climat": "Dfc (Subarctique de montagne)",
+      "temp_max": 15.0,
+      "temp_min": -8.0
+    },
+    {
+      "station_abbr": "CHB",
+      "NPA": "1343",
+      "type_climat": "Dfb (Continental humide)",
+      "temp_max": 21.0,
+      "temp_min": -6.0
+    },
+    {
+      "station_abbr": "CIM",
+      "NPA": "6605",
+      "type_climat": "ET (Toundra alpine)",
+      "temp_max": 12.0,
+      "temp_min": -9.0
+    },
+    {
+      "station_abbr": "CMA",
+      "NPA": "7138",
+      "type_climat": "ET (Toundra froide de montagne)",
+      "temp_max": 10.0,
+      "temp_min": -12.0
+    },
+    {
+      "station_abbr": "COM",
+      "NPA": "6716",
+      "type_climat": "Cfb (Tempéré chaud)",
+      "temp_max": 27.0,
+      "temp_min": 1.0
+    },
+    {
+      "station_abbr": "COV",
+      "NPA": "7513",
+      "type_climat": "EF (Glacial)",
+      "temp_max": 2.0,
+      "temp_min": -17.0
+    },
+    {
+      "station_abbr": "CRM",
+      "NPA": "2088",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 23.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "DAV",
+      "NPA": "7270",
+      "type_climat": "Dfc (Subarctique de montagne)",
+      "temp_max": 17.0,
+      "temp_min": -10.0
+    },
+    {
+      "station_abbr": "DEM",
+      "NPA": "2800",
+      "type_climat": "Cfb (Océanique tempéré)",
+      "temp_max": 25.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "DIA",
+      "NPA": "1865",
+      "type_climat": "Dfc (Subarctique alpin)",
+      "temp_max": 14.0,
+      "temp_min": -9.0
+    },
+    {
+      "station_abbr": "DIS",
+      "NPA": "7180",
+      "type_climat": "Dfc (Subarctique de montagne)",
+      "temp_max": 18.0,
+      "temp_min": -8.0
+    },
+    {
+      "station_abbr": "DOL",
+      "NPA": "1264",
+      "type_climat": "Cfb (Océanique de montagne)",
+      "temp_max": 20.0,
+      "temp_min": -5.0
+    },
+    {
+      "station_abbr": "EBK",
+      "NPA": "9642",
+      "type_climat": "Cfb (Océanique alpin)",
+      "temp_max": 22.0,
+      "temp_min": -4.0
+    },
+    {
+      "station_abbr": "EGH",
+      "NPA": "3992",
+      "type_climat": "ET (Toundra alpine)",
+      "temp_max": 8.0,
+      "temp_min": -15.0
+    },
+    {
+      "station_abbr": "EGO",
+      "NPA": "6243",
+      "type_climat": "Cfb (Océanique tempéré)",
+      "temp_max": 24.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "EIN",
+      "NPA": "8840",
+      "type_climat": "Dfb (Continental humide de montagne)",
+      "temp_max": 19.0,
+      "temp_min": -8.0
+    },
+    {
+      "station_abbr": "ELM",
+      "NPA": "8767",
+      "type_climat": "Dfc (Subarctique alpin)",
+      "temp_max": 17.0,
+      "temp_min": -9.0
+    },
+    {
+      "station_abbr": "ENG",
+      "NPA": "6390",
+      "type_climat": "Dfc (Subarctique de montagne)",
+      "temp_max": 18.0,
+      "temp_min": -7.0
+    },
+    {
+      "station_abbr": "EVI",
+      "NPA": "1902",
+      "type_climat": "Cfb (Tempéré chaud à influence alpine)",
+      "temp_max": 27.0,
+      "temp_min": 1.0
+    },
+    {
+      "station_abbr": "EVO",
+      "NPA": "1983",
+      "type_climat": "Dfc (Subarctique de montagne)",
+      "temp_max": 18.0,
+      "temp_min": -8.0
+    },
+    {
+      "station_abbr": "FAH",
+      "NPA": "2916",
+      "type_climat": "Cfb (Océanique tempéré)",
+      "temp_max": 24.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "FLU",
+      "NPA": "6173",
+      "type_climat": "Dfb (Continental humide de montagne)",
+      "temp_max": 20.0,
+      "temp_min": -6.0
+    },
+    {
+      "station_abbr": "FRE",
+      "NPA": "1453",
+      "type_climat": "Dfb (Continental humide du Jura)",
+      "temp_max": 21.0,
+      "temp_min": -7.0
+    },
+    {
+      "station_abbr": "FRU",
+      "NPA": "3714",
+      "type_climat": "Cfb (Océanique tempéré de montagne)",
+      "temp_max": 23.0,
+      "temp_min": -4.0
+    },
+    {
+      "station_abbr": "GEN",
+      "NPA": "6874",
+      "type_climat": "Cfb (Tempéré chaud à influence méditerranéenne)",
+      "temp_max": 25.0,
+      "temp_min": 3.0
+    },
+    {
+      "station_abbr": "GES",
+      "NPA": "6442",
+      "type_climat": "Cfb (Océanique doux)",
+      "temp_max": 24.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "GIH",
+      "NPA": "6074",
+      "type_climat": "Cfb (Océanique tempéré)",
+      "temp_max": 24.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "GLA",
+      "NPA": "8750",
+      "type_climat": "Cfb (Océanique de montagne)",
+      "temp_max": 25.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "GOE",
+      "NPA": "4655",
+      "type_climat": "Cfb (Océanique tempéré)",
+      "temp_max": 26.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "GOR",
+      "NPA": "3920",
+      "type_climat": "ET (Toundra alpine froide)",
+      "temp_max": 8.0,
+      "temp_min": -16.0
+    },
+    {
+      "station_abbr": "GOS",
+      "NPA": "6487",
+      "type_climat": "Dfc (Subarctique alpin)",
+      "temp_max": 15.0,
+      "temp_min": -10.0
+    },
+    {
+      "station_abbr": "GRA",
+      "NPA": "1725",
+      "type_climat": "Cfb (Océanique tempéré)",
+      "temp_max": 24.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "GRC",
+      "NPA": "3925",
+      "type_climat": "Dfc (Subarctique alpin)",
+      "temp_max": 16.0,
+      "temp_min": -9.0
+    },
+    {
+      "station_abbr": "GRE",
+      "NPA": "2540",
+      "type_climat": "Cfb (Océanique)",
+      "temp_max": 25.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "GRH",
+      "NPA": "3864",
+      "type_climat": "ET (Toundra alpine froide)",
+      "temp_max": 10.0,
+      "temp_min": -14.0
+    },
+    {
+      "station_abbr": "GRO",
+      "NPA": "6537",
+      "type_climat": "Cfb (Tempéré chaud à influence méditerranéenne)",
+      "temp_max": 27.0,
+      "temp_min": 2.0
+    },
+    {
+      "station_abbr": "GSB",
+      "NPA": "1946",
+      "type_climat": "ET (Toundra alpine)",
+      "temp_max": 7.0,
+      "temp_min": -15.0
+    },
+    {
+      "station_abbr": "GUE",
+      "NPA": "6490",
+      "type_climat": "Dfc (Subarctique alpin)",
+      "temp_max": 15.0,
+      "temp_min": -9.0
+    },
+    {
+      "station_abbr": "GUT",
+      "NPA": "8594",
+      "type_climat": "Cfb (Océanique tempéré)",
+      "temp_max": 24.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "GVE",
+      "NPA": "1215",
+      "type_climat": "Cfb (Océanique tempéré)",
+      "temp_max": 27.0,
+      "temp_min": 0.0
+    },
+    {
+      "station_abbr": "HAI",
+      "NPA": "8268",
+      "type_climat": "Cfb (Océanique doux)",
+      "temp_max": 25.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "HLL",
+      "NPA": "8215",
+      "type_climat": "Cfb (Océanique tempéré du plateau)",
+      "temp_max": 24.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "HOE",
+      "NPA": "8496",
+      "type_climat": "Cfb (Océanique montagnard)",
+      "temp_max": 22.0,
+      "temp_min": -5.0
+    },
+    {
+      "station_abbr": "ILZ",
+      "NPA": "7130",
+      "type_climat": "Dfb (Continental humide alpin)",
+      "temp_max": 21.0,
+      "temp_min": -6.0
+    },
+    {
+      "station_abbr": "INT",
+      "NPA": "3800",
+      "type_climat": "Cfb (Océanique tempéré de montagne)",
+      "temp_max": 24.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "JUN",
+      "NPA": "3801",
+      "type_climat": "ET (Toundra alpine froide)",
+      "temp_max": 2.0,
+      "temp_min": -17.0
+    },
+    {
+      "station_abbr": "KLO",
+      "NPA": "8302",
+      "type_climat": "Cfb (Océanique tempéré)",
+      "temp_max": 26.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "KOP",
+      "NPA": "3425",
+      "type_climat": "Cfb (Océanique tempéré du plateau)",
+      "temp_max": 25.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "LAC",
+      "NPA": "8853",
+      "type_climat": "Cfb (Océanique doux du plateau)",
+      "temp_max": 25.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "LAE",
+      "NPA": "8165",
+      "type_climat": "Cfb (Océanique montagnard)",
+      "temp_max": 23.0,
+      "temp_min": -4.0
+    },
+    {
+      "station_abbr": "LAG",
+      "NPA": "3550",
+      "type_climat": "Dfb (Continental humide)",
+      "temp_max": 23.0,
+      "temp_min": -5.0
+    },
+    {
+      "station_abbr": "LAT",
+      "NPA": "7482",
+      "type_climat": "Dfc (Subarctique alpin)",
+      "temp_max": 16.0,
+      "temp_min": -9.0
+    },
+    {
+      "station_abbr": "LEI",
+      "NPA": "5325",
+      "type_climat": "Cfb (Océanique tempéré)",
+      "temp_max": 25.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "LUG",
+      "NPA": "6900",
+      "type_climat": "Cfa (Tempéré chaud à été long, influencé par la Méditerranée)",
+      "temp_max": 29.0,
+      "temp_min": 3.0
+    },
+    {
+      "station_abbr": "LUZ",
+      "NPA": "6003",
+      "type_climat": "Cfb (Océanique doux du plateau)",
+      "temp_max": 26.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "MAG",
+      "NPA": "6593",
+      "type_climat": "Cfa (Tempéré chaud à influence méditerranéenne)",
+      "temp_max": 30.0,
+      "temp_min": 2.0
+    },
+    {
+      "station_abbr": "MAH",
+      "NPA": "1438",
+      "type_climat": "Cfb (Océanique doux du Jura vaudois)",
+      "temp_max": 25.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "MAR",
+      "NPA": "1923",
+      "type_climat": "Dfb (Continental humide alpin)",
+      "temp_max": 18.0,
+      "temp_min": -7.0
+    },
+    {
+      "station_abbr": "MAS",
+      "NPA": "1633",
+      "type_climat": "Cfb (Océanique tempéré de plateau)",
+      "temp_max": 24.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "MER",
+      "NPA": "3860",
+      "type_climat": "Dfb (Continental humide de montagne)",
+      "temp_max": 22.0,
+      "temp_min": -5.0
+    },
+    {
+      "station_abbr": "MLS",
+      "NPA": "1663",
+      "type_climat": "Dfc (Subarctique alpin)",
+      "temp_max": 17.0,
+      "temp_min": -8.0
+    },
+    {
+      "station_abbr": "MOA",
+      "NPA": "6295",
+      "type_climat": "Cfb (Océanique doux du plateau)",
+      "temp_max": 25.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "MOB",
+      "NPA": "1934",
+      "type_climat": "Dfb (Continental humide alpin)",
+      "temp_max": 19.0,
+      "temp_min": -6.0
+    },
+    {
+      "station_abbr": "MOE",
+      "NPA": "4313",
+      "type_climat": "Cfb (Océanique tempéré du Plateau)",
+      "temp_max": 26.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "MTE",
+      "NPA": "3961",
+      "type_climat": "Dfb (Continental humide alpin)",
+      "temp_max": 21.0,
+      "temp_min": -7.0
+    },
+    {
+      "station_abbr": "MTR",
+      "NPA": "6746",
+      "type_climat": "ET (Toundra alpine)",
+      "temp_max": 16.0,
+      "temp_min": -9.0
+    },
+    {
+      "station_abbr": "MUB",
+      "NPA": "3203",
+      "type_climat": "Cfb (Tempéré du Plateau)",
+      "temp_max": 25.0,
+      "temp_min": -1.0
+    },
+    {
+      "station_abbr": "MVE",
+      "NPA": "3963",
+      "type_climat": "Dfb (Continental humide alpin)",
+      "temp_max": 22.0,
+      "temp_min": -5.0
+    },
+    {
+      "station_abbr": "NAP",
+      "NPA": "3550",
+      "type_climat": "Dfb (Continental humide de moyenne montagne)",
+      "temp_max": 20.0,
+      "temp_min": -6.0
+    },
+    {
+      "station_abbr": "NAS",
+      "NPA": "7550",
+      "type_climat": "Dfc (Subarctique alpin)",
+      "temp_max": 17.0,
+      "temp_min": -9.0
+    },
+    {
+      "station_abbr": "NEU",
+      "NPA": "2000",
+      "type_climat": "Cfb (Océanique doux du Plateau)",
+      "temp_max": 24.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "OBR",
+      "NPA": "9463",
+      "type_climat": "Cfb (Tempéré alpin de plaine)",
+      "temp_max": 26.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "ORO",
+      "NPA": "1610",
+      "type_climat": "Cfb (Océanique tempéré du Jura vaudois)",
+      "temp_max": 23.0,
+      "temp_min": -4.0
+    },
+    {
+      "station_abbr": "OTL",
+      "NPA": "6605",
+      "type_climat": "Cfa (Subtropical humide du Tessin)",
+      "temp_max": 30.0,
+      "temp_min": 2.0
+    },
+    {
+      "station_abbr": "PAY",
+      "NPA": "1530",
+      "type_climat": "Cfb (Océanique doux du Plateau)",
+      "temp_max": 25.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "PFA",
+      "NPA": "8330",
+      "type_climat": "Cfb (Océanique tempéré du Plateau oriental)",
+      "temp_max": 26.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "PIL",
+      "NPA": "6010",
+      "type_climat": "Dfb (Continental humide alpin)",
+      "temp_max": 18.0,
+      "temp_min": -7.0
+    },
+    {
+      "station_abbr": "PIO",
+      "NPA": "6776",
+      "type_climat": "Dfc (Subarctique alpin)",
+      "temp_max": 16.0,
+      "temp_min": -8.0
+    },
+    {
+      "station_abbr": "PLF",
+      "NPA": "1716",
+      "type_climat": "Cfb (Océanique tempéré du Plateau fribourgeois)",
+      "temp_max": 23.0,
+      "temp_min": -4.0
+    },
+    {
+      "station_abbr": "PMA",
+      "NPA": "7460",
+      "type_climat": "Dfc (Subarctique alpin)",
+      "temp_max": 17.0,
+      "temp_min": -9.0
+    },
+    {
+      "station_abbr": "PRE",
+      "NPA": "1162",
+      "type_climat": "Cfb (Océanique doux du Léman)",
+      "temp_max": 26.0,
+      "temp_min": -1.0
+    },
+    {
+      "station_abbr": "PSI",
+      "NPA": "5232",
+      "type_climat": "Cfb (Tempéré du Plateau nord)",
+      "temp_max": 25.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "PUY",
+      "NPA": "1009",
+      "type_climat": "Cfb (Océanique doux lémanique)",
+      "temp_max": 27.0,
+      "temp_min": 0.0
+    },
+    {
+      "station_abbr": "QUI",
+      "NPA": "8878",
+      "type_climat": "Cfb (Océanique tempéré des rives alpines)",
+      "temp_max": 25.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "RAG",
+      "NPA": "7310",
+      "type_climat": "Cfb (Tempéré alpin du Rhin)",
+      "temp_max": 26.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "REH",
+      "NPA": "8046",
+      "type_climat": "Cfb (Océanique doux urbain)",
+      "temp_max": 27.0,
+      "temp_min": 0.0
+    },
+    {
+      "station_abbr": "ROB",
+      "NPA": "7742",
+      "type_climat": "Dfb (Continental humide de haute vallée)",
+      "temp_max": 19.0,
+      "temp_min": -7.0
+    },
+    {
+      "station_abbr": "ROE",
+      "NPA": "6690",
+      "type_climat": "Dfc (Subarctique alpin)",
+      "temp_max": 15.0,
+      "temp_min": -9.0
+    },
+    {
+      "station_abbr": "RUE",
+      "NPA": "4497",
+      "type_climat": "Cfb (Océanique tempéré du Plateau bâlois)",
+      "temp_max": 25.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "SAE",
+      "NPA": "9657",
+      "type_climat": "Dfc (Subarctique alpin du Säntis)",
+      "temp_max": 13.0,
+      "temp_min": -10.0
+    },
+    {
+      "station_abbr": "SAG",
+      "NPA": "6417",
+      "type_climat": "Cfb (Tempéré de montagne moyenne)",
+      "temp_max": 22.0,
+      "temp_min": -4.0
+    },
+    {
+      "station_abbr": "SAM",
+      "NPA": "7503",
+      "type_climat": "Dfb (Continental humide alpin)",
+      "temp_max": 19.0,
+      "temp_min": -6.0
+    },
+    {
+      "station_abbr": "SBE",
+      "NPA": "6565",
+      "type_climat": "Dfc (Subarctique de haute montagne)",
+      "temp_max": 15.0,
+      "temp_min": -8.0
+    },
+    {
+      "station_abbr": "SBO",
+      "NPA": "6855",
+      "type_climat": "Cfa (Subtropical humide du Mendrisiotto)",
+      "temp_max": 30.0,
+      "temp_min": 2.0
+    },
+    {
+      "station_abbr": "SCM",
+      "NPA": "8716",
+      "type_climat": "Cfb (Océanique tempéré du Plateau oriental)",
+      "temp_max": 25.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "SCU",
+      "NPA": "7550",
+      "type_climat": "Dfb (Continental humide alpin)",
+      "temp_max": 19.0,
+      "temp_min": -6.0
+    },
+    {
+      "station_abbr": "SHA",
+      "NPA": "8200",
+      "type_climat": "Cfb (Océanique doux du nord-est)",
+      "temp_max": 27.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "SIA",
+      "NPA": "7516",
+      "type_climat": "Dfc (Subarctique alpin des Grisons)",
+      "temp_max": 17.0,
+      "temp_min": -8.0
+    },
+    {
+      "station_abbr": "SIM",
+      "NPA": "3907",
+      "type_climat": "Dfb (Continental humide de haute montagne)",
+      "temp_max": 18.0,
+      "temp_min": -7.0
+    },
+    {
+      "station_abbr": "SIO",
+      "NPA": "1950",
+      "type_climat": "Cfb (Tempéré sec du Valais central)",
+      "temp_max": 28.0,
+      "temp_min": -1.0
+    },
+    {
+      "station_abbr": "SMA",
+      "NPA": "8044",
+      "type_climat": "Cfb (Océanique doux urbain de Zurich)",
+      "temp_max": 27.0,
+      "temp_min": 0.0
+    },
+    {
+      "station_abbr": "SMM",
+      "NPA": "7536",
+      "type_climat": "Dfc (Subarctique alpin de haute vallée)",
+      "temp_max": 16.0,
+      "temp_min": -9.0
+    },
+    {
+      "station_abbr": "SPF",
+      "NPA": "6170",
+      "type_climat": "Cfb (Océanique tempéré des Préalpes)",
+      "temp_max": 23.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "SRS",
+      "NPA": "7220",
+      "type_climat": "Dfb (Continental humide alpin des Grisons)",
+      "temp_max": 20.0,
+      "temp_min": -6.0
+    },
+    {
+      "station_abbr": "STC",
+      "NPA": "4125",
+      "type_climat": "Cfb (Océanique tempéré du Plateau bâlois)",
+      "temp_max": 26.0,
+      "temp_min": -1.0
+    },
+    {
+      "station_abbr": "STG",
+      "NPA": "9000",
+      "type_climat": "Cfb (Océanique tempéré du nord-est)",
+      "temp_max": 25.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "STK",
+      "NPA": "8266",
+      "type_climat": "Cfb (Océanique doux du lac de Constance)",
+      "temp_max": 26.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "TAE",
+      "NPA": "8357",
+      "type_climat": "Cfb (Océanique tempéré du Plateau oriental)",
+      "temp_max": 25.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "THU",
+      "NPA": "3600",
+      "type_climat": "Cfb (Océanique tempéré du Plateau bernois)",
+      "temp_max": 26.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "TIT",
+      "NPA": "6390",
+      "type_climat": "ET (Toundra alpine du massif uranais)",
+      "temp_max": 14.0,
+      "temp_min": -10.0
+    },
+    {
+      "station_abbr": "UEB",
+      "NPA": "8143",
+      "type_climat": "Cfb (Océanique doux du Plateau zurichois)",
+      "temp_max": 27.0,
+      "temp_min": 0.0
+    },
+    {
+      "station_abbr": "ULR",
+      "NPA": "3988",
+      "type_climat": "Dfc (Subarctique alpin du Haut-Valais)",
+      "temp_max": 16.0,
+      "temp_min": -9.0
+    },
+    {
+      "station_abbr": "VAB",
+      "NPA": "7077",
+      "type_climat": "Dfb (Continental humide alpin des Grisons)",
+      "temp_max": 19.0,
+      "temp_min": -6.0
+    },
+    {
+      "station_abbr": "VAD",
+      "NPA": "9490",
+      "type_climat": "Cfb (Océanique tempéré de vallée alpine)",
+      "temp_max": 25.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "VEV",
+      "NPA": "1802",
+      "type_climat": "Cfb (Océanique doux du Léman)",
+      "temp_max": 27.0,
+      "temp_min": 0.0
+    },
+    {
+      "station_abbr": "VIO",
+      "NPA": "7603",
+      "type_climat": "Dfc (Subarctique alpin du Val Bregaglia)",
+      "temp_max": 17.0,
+      "temp_min": -8.0
+    },
+    {
+      "station_abbr": "VIS",
+      "NPA": "3930",
+      "type_climat": "Cfb (Tempéré sec du Valais)",
+      "temp_max": 29.0,
+      "temp_min": -1.0
+    },
+    {
+      "station_abbr": "VIT",
+      "NPA": "1058",
+      "type_climat": "Cfb (Océanique tempéré du Jura vaudois)",
+      "temp_max": 24.0,
+      "temp_min": -3.0
+    },
+    {
+      "station_abbr": "VLS",
+      "NPA": "7132",
+      "type_climat": "Dfc (Subarctique alpin des Grisons)",
+      "temp_max": 17.0,
+      "temp_min": -8.0
+    },
+    {
+      "station_abbr": "WAE",
+      "NPA": "8820",
+      "type_climat": "Cfb (Océanique tempéré du Plateau zurichois)",
+      "temp_max": 26.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "WFJ",
+      "NPA": "7260",
+      "type_climat": "ET (Toundra alpine du Weissfluhjoch)",
+      "temp_max": 13.0,
+      "temp_min": -11.0
+    },
+    {
+      "station_abbr": "WYN",
+      "NPA": "4923",
+      "type_climat": "Cfb (Océanique tempéré du Plateau bernois)",
+      "temp_max": 25.0,
+      "temp_min": -2.0
+    },
+    {
+      "station_abbr": "ZER",
+      "NPA": "3920",
+      "type_climat": "Dfc (Subarctique alpin de haute montagne)",
+      "temp_max": 15.0,
+      "temp_min": -10.0
+    }
+  ]
+}

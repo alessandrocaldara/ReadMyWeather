@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Live data cache: the API downloads it from MeteoSwiss (refreshed at most every 10 minutes)
+data_capteurs.json
